@@ -1,0 +1,91 @@
+group,question,option,count,answered,percent
+all,q14,Very familiar,106,398,26.63
+all,q14,Familiar,99,398,24.87
+all,q14,Somewhat familiar,97,398,24.37
+all,q14,Extremely familiar,81,398,20.35
+all,q14,Not familiar at all,13,398,3.27
+all,q14,Don't know or not sure,2,398,0.5
+all,q16,3 to 5 years,111,398,27.89
+all,q16,6 to 10 years,65,398,16.33
+all,q16,Less than 1 year,55,398,13.82
+all,q16,1 to 2 years,55,398,13.82
+all,q16,11 to 15 years,34,398,8.54
+all,q16,Don't know or not sure,29,398,7.29
+all,q16,More than 20 years,26,398,6.53
+all,q16,16 to 20 years,23,398,5.78
+all,q17,"Self-study (e.g., online tutorials, videos, books)",294,398,73.87
+all,q17,Accumulated on-the-job experience,274,398,68.84
+all,q17,Industry training and/or certification courses (instructor-led or self-paced),136,398,34.17
+all,q17,Workshops or seminars,122,398,30.65
+all,q17,"Formal education (e.g., college and university courses)",97,398,24.37
+all,q17,Other (please specify),13,398,3.27
+all,q17,Don't know or not sure,12,398,3.02
+all,q20,No,202,398,50.75
+all,q20,Yes,181,398,45.48
+all,q20,Don't know or not sure,15,398,3.77
+all,q28,Time constraints,187,324,57.72
+all,q28,Lack of security awareness and training,162,324,50.0
+all,q28,Complexity of software and infrastructure,144,324,44.44
+all,q28,Integration into existing processes,126,324,38.89
+all,q28,Keeping up with emerging threats,116,324,35.8
+all,q28,"Lack of management support, advocacy, and recognition",113,324,34.88
+all,q28,Money constraints,110,324,33.95
+all,q28,Secure deployment and operations (CI/CD integration without slowing delivery),98,324,30.25
+all,q28,Bad perception of security work,76,324,23.46
+all,q28,Regulatory compliance and data privacy (which creates additional complexity),72,324,22.22
+all,q28,Other (please specify),12,324,3.7
+all,q28,Don't know or not sure,8,324,2.47
+all,q31,I'm not aware of a good course on the topic,66,150,44.0
+all,q31,I haven't been able to find the time,66,150,44.0
+all,q31,We haven't budgeted funds to cover these kind of courses,43,150,28.67
+all,q31,I believe I already know enough about the subject,19,150,12.67
+all,q31,Secure software development is not relevant to my role,14,150,9.33
+all,q31,Other (please specify),11,150,7.33
+all,q31,Secure software development is not an important enough topic,10,150,6.67
+all,q31,Secure software development is not relevant to my organization,6,150,4.0
+all,q31,Don't know or not sure,4,150,2.67
+developer,q14,Familiar,56,199,28.14
+developer,q14,Very familiar,53,199,26.63
+developer,q14,Somewhat familiar,48,199,24.12
+developer,q14,Extremely familiar,35,199,17.59
+developer,q14,Not familiar at all,6,199,3.02
+developer,q14,Don't know or not sure,1,199,0.5
+developer,q16,3 to 5 years,60,199,30.15
+developer,q16,6 to 10 years,30,199,15.08
+developer,q16,1 to 2 years,28,199,14.07
+developer,q16,Less than 1 year,26,199,13.07
+developer,q16,11 to 15 years,16,199,8.04
+developer,q16,Don't know or not sure,15,199,7.54
+developer,q16,16 to 20 years,13,199,6.53
+developer,q16,More than 20 years,11,199,5.53
+developer,q17,"Self-study (e.g., online tutorials, videos, books)",149,199,74.87
+developer,q17,Accumulated on-the-job experience,140,199,70.35
+developer,q17,Industry training and/or certification courses (instructor-led or self-paced),66,199,33.17
+developer,q17,Workshops or seminars,61,199,30.65
+developer,q17,"Formal education (e.g., college and university courses)",48,199,24.12
+developer,q17,Don't know or not sure,5,199,2.51
+developer,q17,Other (please specify),4,199,2.01
+developer,q20,No,100,199,50.25
+developer,q20,Yes,92,199,46.23
+developer,q20,Don't know or not sure,7,199,3.52
+developer,q28,Time constraints,107,163,65.64
+developer,q28,Lack of security awareness and training,76,163,46.63
+developer,q28,Complexity of software and infrastructure,68,163,41.72
+developer,q28,Keeping up with emerging threats,66,163,40.49
+developer,q28,Integration into existing processes,63,163,38.65
+developer,q28,Money constraints,57,163,34.97
+developer,q28,"Lack of management support, advocacy, and recognition",52,163,31.9
+developer,q28,Secure deployment and operations (CI/CD integration without slowing delivery),46,163,28.22
+developer,q28,Bad perception of security work,37,163,22.7
+developer,q28,Regulatory compliance and data privacy (which creates additional complexity),36,163,22.09
+developer,q28,Don't know or not sure,8,163,4.91
+developer,q28,Other (please specify),1,163,0.61
+developer,q31,I'm not aware of a good course on the topic,37,79,46.84
+developer,q31,I haven't been able to find the time,34,79,43.04
+developer,q31,We haven't budgeted funds to cover these kind of courses,20,79,25.32
+developer,q31,I believe I already know enough about the subject,8,79,10.13
+developer,q31,Secure software development is not relevant to my role,8,79,10.13
+developer,q31,Secure software development is not an important enough topic,6,79,7.59
+developer,q31,Other (please specify),5,79,6.33
+developer,q31,Secure software development is not relevant to my organization,4,79,5.06
+developer,q31,Don't know or not sure,3,79,3.8

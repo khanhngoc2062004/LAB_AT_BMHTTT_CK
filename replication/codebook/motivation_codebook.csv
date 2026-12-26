@@ -1,0 +1,13 @@
+code_id,category,code_name,definition,source
+M01,Intrinsic Motivation,Self-improvement,"The interest in, and self-satisfaction from, improving one's implementation",motivationAmotivationTable.tex
+M02,Extrinsic Motivation - Integrated,Professional responsibility,Feeling responsible as a professional,motivationAmotivationTable.tex
+M03,Extrinsic Motivation - Integrated,Concern for users,Caring about users' privacy and security,motivationAmotivationTable.tex
+M04,Extrinsic Motivation - Identified,Understanding the implications,Recognizing and understanding the potential implications of ignoring security,motivationAmotivationTable.tex
+M05,Extrinsic Motivation - Identified,Company reputation,The company and its employees care about their reputation and how customers perceive the company,motivationAmotivationTable.tex
+M06,Extrinsic Motivation - Identified,Shared responsibility,The responsibility of software security is shared among different teams within the project team,motivationAmotivationTable.tex
+M07,Extrinsic Motivation - Identified,Induced initiative,Opportunities may exist that lead developers to take the software security initiative,motivationAmotivationTable.tex
+M08,Extrinsic Motivation - Introjected,Prestige,Acknowledgement and preserving self-image,motivationAmotivationTable.tex
+M09,Extrinsic Motivation - External,Audit fear,The presence of an overseeing and supervising entity,motivationAmotivationTable.tex
+M10,Extrinsic Motivation - External,Business loss,"Losses that a business can incur, e.g., losing customers, due to security issues",motivationAmotivationTable.tex
+M11,Extrinsic Motivation - External,Pressure,Continuous pressure by superiors,motivationAmotivationTable.tex
+M12,Extrinsic Motivation - External,Career advancement,Software security efforts and knowledge move employees up in the hierarchy,motivationAmotivationTable.tex

@@ -1,0 +1,34 @@
+code_id,code_name,units,respondents
+A01,Lack of resources,0,0
+A02,Lack of support,0,0
+A03,Not my responsibility,0,0
+A04,Security is handled elsewhere,0,0
+A05,Induced passiveness,0,0
+A06,No perceived loss,0,0
+A07,No perceived risk,1,1
+A08,Competing priorities,1,1
+A09,Inflexibility,0,0
+K01,Attending mandatory training,0,0
+K02,Receiving in-context support,2,2
+K03,Using CR as a learning tool,0,0
+K04,Participating in mediated social contact opportunities,0,0
+K05,Attending employer-sponsored talks,0,0
+K06,Referring to optional material,0,0
+K07,Attending conferences,1,1
+K08,Collaborating in the workplace,0,0
+K09,Taking courses,5,5
+K10,Searching online,14,13
+K11,Reading information and discussion websites,49,42
+K12,Seeking help,8,8
+M01,Self-improvement,0,0
+M02,Professional responsibility,0,0
+M03,Concern for users,2,2
+M04,Understanding the implications,0,0
+M05,Company reputation,0,0
+M06,Shared responsibility,0,0
+M07,Induced initiative,0,0
+M08,Prestige,0,0
+M09,Audit fear,0,0
+M10,Business loss,0,0
+M11,Pressure,0,0
+M12,Career advancement,0,0

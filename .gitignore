@@ -1,0 +1,15 @@
+*.bak
+*.tmp
+.env
+.env.*
+*.pem
+*.key
+results/demo_*/
+data/
+replication/source/
+replication/analysis/
+results/coding_queue_template.csv
+results/phase1/coding_queue_template.csv
+results/**/combined_reviewed.csv
+results/**/refined_units.csv
+logs/

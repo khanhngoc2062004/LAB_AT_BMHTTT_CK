@@ -1,0 +1,13 @@
+code_id,initiator,learning_type,code_name,source
+K01,Employer,Formal,Attending mandatory training,knowledgeTaxonomyTable.tex
+K02,Employer,Semi-formal,Receiving in-context support,knowledgeTaxonomyTable.tex
+K03,Employer,Semi-formal,Using CR as a learning tool,knowledgeTaxonomyTable.tex
+K04,Employer,Informal,Participating in mediated social contact opportunities,knowledgeTaxonomyTable.tex
+K05,Employer & Developer,Formal,Attending employer-sponsored talks,knowledgeTaxonomyTable.tex
+K06,Employer & Developer,Formal,Referring to optional material,knowledgeTaxonomyTable.tex
+K07,Employer & Developer,Semi-formal,Attending conferences,knowledgeTaxonomyTable.tex
+K08,Employer & Developer,Informal,Collaborating in the workplace,knowledgeTaxonomyTable.tex
+K09,Developer,Formal,Taking courses,knowledgeTaxonomyTable.tex
+K10,Developer,Semi-formal,Searching online,knowledgeTaxonomyTable.tex
+K11,Developer,Semi-formal,Reading information and discussion websites,knowledgeTaxonomyTable.tex
+K12,Developer,Informal,Seeking help,knowledgeTaxonomyTable.tex

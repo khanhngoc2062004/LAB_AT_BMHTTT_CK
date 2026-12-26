@@ -1,0 +1,4 @@
+relevance,count,denominator,percent
+RELEVANT,36,40,90.0
+INSUFFICIENT,3,40,7.5
+PARTIAL,1,40,2.5

@@ -1,0 +1,29 @@
+question,response,count,answered,percent
+q10,Very important,59,137,43.07
+q10,Extremely important,40,137,29.2
+q10,Moderately important,23,137,16.79
+q10,Slightly important,12,137,8.76
+q10,Not at all important,3,137,2.19
+q16,Sometimes,45,137,32.85
+q16,Often,32,137,23.36
+q16,Rarely,32,137,23.36
+q16,Never,18,137,13.14
+q16,Almost always,10,137,7.3
+q17,Sometimes,52,137,37.96
+q17,Often,34,137,24.82
+q17,Rarely,20,137,14.6
+q17,Almost always,16,137,11.68
+q17,Never,15,137,10.95
+q18,Never,46,137,33.58
+q18,Rarely,42,137,30.66
+q18,Sometimes,32,137,23.36
+q18,Often,9,137,6.57
+q18,Almost always,8,137,5.84
+q19,Never,75,137,54.74
+q19,Rarely,34,137,24.82
+q19,Sometimes,19,137,13.87
+q19,Often,7,137,5.11
+q19,Almost always,2,137,1.46
+q21,No,81,137,59.12
+q21,Maybe,39,137,28.47
+q21,Yes,17,137,12.41

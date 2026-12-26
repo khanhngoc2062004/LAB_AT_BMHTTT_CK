@@ -1,0 +1,9 @@
+Total reviewed units: 40
+Eligible units: 37
+Non-eligible units: 3
+Changed coding decisions: 0
+Unchanged coding decisions: 40
+Reference code assignments: 15
+Distinct reference codes: 7
+Distinct emergent themes: 23
+Independent inter-rater reliability: NOT ASSESSED

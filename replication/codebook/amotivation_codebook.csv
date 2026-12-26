@@ -1,0 +1,10 @@
+code_id,category,code_name,definition,source
+A01,Amotivation - Felt lack of competence,Lack of resources,"The shortage in resources, e.g., budget and human power, needed to perform security tasks",motivationAmotivationTable.tex
+A02,Amotivation - Felt lack of competence,Lack of support,"The inadequate security tools and processes, or the lack thereof",motivationAmotivationTable.tex
+A03,"Amotivation - Lack of interest, relevance, value",Not my responsibility,Security is not part of my duties,motivationAmotivationTable.tex
+A04,"Amotivation - Lack of interest, relevance, value",Security is handled elsewhere,Security is another entity's responsibility,motivationAmotivationTable.tex
+A05,"Amotivation - Lack of interest, relevance, value",Induced passiveness,The surrounding environment causes passiveness towards security,motivationAmotivationTable.tex
+A06,"Amotivation - Lack of interest, relevance, value",No perceived loss,"The lack of competition, expected repercussions, and loss",motivationAmotivationTable.tex
+A07,"Amotivation - Lack of interest, relevance, value",No perceived risk,The company or application type is perceived as not a valuable target for attacks,motivationAmotivationTable.tex
+A08,"Amotivation - Lack of interest, relevance, value",Competing priorities,Other tasks compete for resources and are prioritized over security,motivationAmotivationTable.tex
+A09,Amotivation - Defiance/Resistance to influence,Inflexibility,The resistance to new technology and being set in one's way,motivationAmotivationTable.tex
